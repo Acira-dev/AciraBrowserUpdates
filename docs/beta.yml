@@ -1,18 +1,22 @@
 {
-  "version": "0.1.0-beta.14.7",
+  "version": "0.1.0-beta.14.8",
   "files": [
     {
-      "url": "https://github.com/Acira-dev/AciraBrowserUpdates/releases/download/v0.1.0-beta.14.7-windows-076f7c1d/AciraBrowserSetup.exe",
-      "sha512": "I4ljcjxEFo7iF1nIr49EcAsqMDW9wzpxy9hdkmx5ccmZOcM5m8SUzb5o8edfqZzFzn0qld09Kg7Wl+FzPE6Jhw==",
-      "size": 247593200
+      "url": "https://github.com/Acira-dev/AciraBrowserUpdates/releases/download/v0.1.0-beta.14.8-windows-d11f73cc/AciraBrowserSetup.exe",
+      "sha512": "1WNgytDL882HCFfQVOIlquwLSxDut2cCBsYIC2IwuJK5XajHvp0K4S8ik8nHPFUtHFWp25IrMzAQEWp3ZHzutA==",
+      "size": 247627808
     }
   ],
-  "path": "https://github.com/Acira-dev/AciraBrowserUpdates/releases/download/v0.1.0-beta.14.7-windows-076f7c1d/AciraBrowserSetup.exe",
-  "sha512": "I4ljcjxEFo7iF1nIr49EcAsqMDW9wzpxy9hdkmx5ccmZOcM5m8SUzb5o8edfqZzFzn0qld09Kg7Wl+FzPE6Jhw==",
-  "releaseDate": "2026-11-30T14:44:57.321Z",
-  "releaseName": "Acira Browser 0.1.0-beta.14.7",
-  "releaseNotes": "- Less battery while you read on a Mac: with the pointer resting, also over text or a link, Acira checks the window's edges far less often. The sidebar and the top bar reveal as fast as before.\n- Less battery while music plays: the player card's glow, its progress line and the sound bars are drawn less often, a long song title scrolls twice and then rests, and the sidebar's edge light rests after a quiet time.\n- The sidebar's edge light holds still while a page scrolls, is typed in or plays a video.\n- Hidden tabs that keep working in the background are now frozen. Pinned tabs, Favorites, uploads and pages with a live connection keep running, and a frozen page still asks about unsaved work before it closes.\n- If you never chose a sleep time, hidden tabs now sleep from 5 minutes on every computer, as they already did on a Mac. Settings shows it, and you can change it.\n- Less memory used by Acira itself and by the New Tab page.\n- Windows: Acira no longer freezes for some seconds at start-up.\n- A slow connection no longer makes pages and downloads hang about a minute after start.\n- Seamless: the sidebar starts moving sooner when you touch the edge.\n- New installs start with tabs in a sidebar. Your own layout stays as it is.\n- The Rail sidebar size is gone: Mini is the narrow sidebar. A window that used Rail opens in Mini.\n- Cmd+Shift+C (Ctrl+Shift+C) copies the page's clean link, without tracking parts. The address field's copy button copies the same link.\n- Windows and Linux: swiping with two fingers on a touchpad to go back or forward is on by default.\n- A PDF that a site opens shows in more cases, in its own tab or in a pop-up window, and a pop-up that only downloads a file closes by itself.\n- The Favorites panel folds again when the icon row sits under it.\n- New tab group and Customize toolbar open straight from their menu, with no empty or flashing frame.\n- Linux: no system title bar above Acira. Minimise, maximise and close sit in Acira's own top row, and the floating bars stay under the pointer on Wayland.\n- Mac: after an update, the installer removes the old copy of the app it set aside, which took about 450 MB each time.\n- Fixes for windows that were opened and closed many times in one session.",
+  "path": "https://github.com/Acira-dev/AciraBrowserUpdates/releases/download/v0.1.0-beta.14.8-windows-d11f73cc/AciraBrowserSetup.exe",
+  "sha512": "1WNgytDL882HCFfQVOIlquwLSxDut2cCBsYIC2IwuJK5XajHvp0K4S8ik8nHPFUtHFWp25IrMzAQEWp3ZHzutA==",
+  "releaseDate": "2026-12-03T10:33:06.395Z",
+  "releaseName": "Acira Browser 0.1.0-beta.14.8",
+  "releaseNotes": "- Seamless with the address in the sidebar: the address row now comes and goes with the sidebar, instead of dropping in and fading over the page.\n- The sidebar shows at once when you press the pointer to the edge of the desktop. Sliding along that edge, or flicking past it, never shows it.\n- Seamless with the address in the sidebar: Cmd+L (Ctrl+L) raises the sidebar and puts you in the address field. Escape there undoes your text and lets the field go.\n- Leaving Seamless: the website now sets off with its card instead of standing still for a moment. In a split view both sites move with the card, stay inside it and are not cut while the sidebar opens.\n- With the sidebar on the right, the website glides with it when it opens with the address in it, and when Seamless ends.\n- Hide the toolbar: Cmd+L (Ctrl+L) no longer pushes the website down or leaves the page empty while the address bar is out.\n- Switching layouts: the Favorites travel with the list, and the address field no longer crosses the buttons.\n- Compact and Focus: the new tab row waits for the old one, the page no longer slides up over the address bar, the address text lands with its bar, the Focus highlight fills its chip, and Compact keeps room for two tabs.\n- Back to Full, the page moves as before instead of stopping short of its last point.\n- Sidebar to Mini and back: the open tab keeps its site's light and one outline, the Favorites' tiles travel whole with their icons, an empty section's line fades with the other texts, and the switch starts as fast with the Christmas theme. No press on the sidebar button is lost in a fast run.\n- The Top bar + sidebar layout gets its look back.\n- In a dark interface, a new page never flashes white before its first paint. A page with no styles of its own is no longer shown as black words on the dark surface.\n- The New Tab picture is there with the tab when it changes for every new tab.\n- A link clicked in another app reaches the running Acira sooner.\n- Right-click on a link's picture or video thumbnail gives the link's choices (Open link in new tab and the rest), also while a preview plays over it.\n- Settings, under Open new tabs in front, names the click: Ctrl+Shift+click (⌘⇧+click on a Mac) on a link always opens it in front.",
   "previousBlockMaps": [
+    {
+      "version": "0.1.0-beta.14.7",
+      "url": "https://github.com/Acira-dev/AciraBrowserUpdates/releases/download/v0.1.0-beta.14.7-windows-076f7c1d/AciraBrowserSetup.exe.blockmap"
+    },
     {
       "version": "0.1.0-beta.14.6",
       "url": "https://github.com/Acira-dev/AciraBrowserUpdates/releases/download/v0.1.0-beta.14.6-windows-04fd9323/AciraBrowserSetup.exe.blockmap"
@@ -32,10 +36,6 @@
     {
       "version": "0.1.0-beta.13.10",
       "url": "https://github.com/Acira-dev/AciraBrowserUpdates/releases/download/v0.1.0-beta.13.10-windows-521922db/AciraBrowserSetup.exe.blockmap"
-    },
-    {
-      "version": "0.1.0-beta.13.9",
-      "url": "https://github.com/Acira-dev/AciraBrowserUpdates/releases/download/v0.1.0-beta.13.9-windows-ed8f287b/AciraBrowserSetup.exe.blockmap"
     }
   ]
 }
