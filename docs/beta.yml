@@ -1,18 +1,22 @@
 {
-  "version": "0.1.0-beta.15",
+  "version": "0.1.0-beta.15.1",
   "files": [
     {
-      "url": "https://github.com/Acira-dev/AciraBrowserUpdates/releases/download/v0.1.0-beta.15-windows-6ffa5a77/AciraBrowserSetup.exe",
-      "sha512": "6cGy5QiEvbRxCImNXKXdzL3TjhBI5QvoJq5cpIucI4NdVkFW4NYHCXXDtYzmUirg+JePKOiiqAZ+jWpYu5aFEg==",
-      "size": 265831088
+      "url": "https://github.com/Acira-dev/AciraBrowserUpdates/releases/download/v0.1.0-beta.15.1-windows-d46ae63d/AciraBrowserSetup.exe",
+      "sha512": "bevoF9GxXAUptHdgX3JWqBZ8ThHflleHzWKbPCFYESYjJPGNFPtq0FnzxfHdTsGKZp7TzlPf+1V3ynSak8LfPg==",
+      "size": 266476656
     }
   ],
-  "path": "https://github.com/Acira-dev/AciraBrowserUpdates/releases/download/v0.1.0-beta.15-windows-6ffa5a77/AciraBrowserSetup.exe",
-  "sha512": "6cGy5QiEvbRxCImNXKXdzL3TjhBI5QvoJq5cpIucI4NdVkFW4NYHCXXDtYzmUirg+JePKOiiqAZ+jWpYu5aFEg==",
-  "releaseDate": "2026-12-26T12:39:48.654Z",
-  "releaseName": "Acira Browser 0.1.0-beta.15",
-  "releaseNotes": "- A new look. The whole browser is one soft glass surface: the sidebar, the top bar and Acira's own pages (New Tab, Settings, History, Downloads) let your desktop show through.\n- Menus and pop-ups close the way they open: back into the place you pressed.\n- Colors, in Settings under Appearance: Off for plain glass, From my picture to take the colors of your New Tab picture, or My colors for your own. Words are easier to read on every color and theme.\n- The Themes shop: try a theme on before you take it. Every theme moves, by day and by night.\n- The agent: hand a task to an AI inside your browser. It shows you its plan first, works in its own tab, and you can stop it or take over at any moment. It is off until you turn it on.\n- Bring the AI you already use. Sign in with a plan you have: ChatGPT, Claude, GitHub Copilot, Grok, Kimi Code, Qwen Code, Meta AI or OpenRouter. Or add a key (Claude, OpenAI, Gemini, OpenRouter and more), use Claude Code or Codex from this computer, or run a model on your own computer with Ollama or LM Studio.\n- It asks before it pays. The question shows the shop and the amount, with a picture of the page behind it, and \"Why am I asked?\" tells you what Acira checked.\n- Every step the agent takes is checked by Acira's safety server, and you can set rules for what it may do on each site.\n- Your chats sit beside the page or open as a page of their own, in the same glass as the rest of the browser, their menus too. They are grouped by day, and a chat that is waiting for you says \"Needs you\" in the sidebar.\n- The agent can work on several chats at once. It can also run a task on a schedule while Acira is open: each run answers in its own chat, and while you are away it only does what you have allowed. At a step that needs you it stops and says which, and Run with me does it again with you there.\n- Acira accounts and sync, now for everybody and only if you want them: your bookmarks, workspaces, favorites, look and history follow you to your other computers, and each can show the tabs open on the others. Your sign back in list comes too: which sites you use, never cookies or passwords. Everything is sealed on your computer before it leaves it.\n- One sign-in for the browser and the agent. A ring around your picture in the chat shows how many tasks you have left this month, and the Plans page shows what your plan gives you.\n- A short welcome the first time you open Beta 15. If you are new, your profile gets the Early Member mark.\n- Save image as and Copy image on every picture. The side panel takes a whole site, with its own zoom and keys.",
+  "path": "https://github.com/Acira-dev/AciraBrowserUpdates/releases/download/v0.1.0-beta.15.1-windows-d46ae63d/AciraBrowserSetup.exe",
+  "sha512": "bevoF9GxXAUptHdgX3JWqBZ8ThHflleHzWKbPCFYESYjJPGNFPtq0FnzxfHdTsGKZp7TzlPf+1V3ynSak8LfPg==",
+  "releaseDate": "2026-12-30T09:50:12.074Z",
+  "releaseName": "Acira Browser 0.1.0-beta.15.1",
+  "releaseNotes": "- Privacy mode blurs email addresses, phone numbers and other personal details in web pages, for when someone can see your screen. Right-click a page to turn it on. It also turns on by itself while a page shares your screen, and off again after.\n- Screenshots are copied right away, so you can paste at once. Edit on the notice opens an editor over the page: crop, draw, write or blur. On a Mac you can also copy the text in the picture.\n- The island: a small pill at the top of the window for music, downloads, new background tabs and timers. Point at it to open it. It shows while the sidebar is hidden, and you can change that in Settings, Sidebar.\n- On a Mac, right-click the island to attach it to the notch. Without a notch it can stay at the top of the screen instead.\n- Type \"timer 10 min\" in the address bar to start a timer.\n- Pages move with your tabs: a page comes in from the side its tab is on, and a page you close goes back to its tab.\n- Give a pinned tab or a Favorite your own icon, an emoji, or one or two letters. Right-click it and choose Change icon.\n- Link previews come in three sizes (Settings, Tabs). You can also drag any edge to the size you like.\n- With Site color on Rich, the address bar has no box around it until you point at it.\n- Founding Contributors and Insiders see their card behind their account in Settings, Account and sync.\n- Your own gradient stands right under Colors in Settings, Appearance: pick several colors under My colors, and turn the new dial to choose which way they run.\n- The browser's menus and pop-ups are rounder and tidier, with icons and more room between the groups.\n- Menus and pop-ups now follow your window's material: Glass, Matte or Glossy (Settings, Appearance, Material).\n- Keep web pages unchanged, for websites that do not work: Acira stops changing what pages see. For every site in Settings, Protection, or for one site from its site panel.\n- All open tabs as pictures: open the tab panel and choose the picture view. Your favorites, side panel sites and pinned extensions wait at its foot.\n- Shake the mouse to open that panel (Settings, Tabs). It is off until you turn it on.\n- With tabs along the top, a small player now shows at the end of the row while something plays. Click it for the full player.\n- One performance choice in Settings, Tabs: Minimal, Balanced or Maximum. Maximum keeps your tabs ready.\n- The small player's glow moves like a wave while a song plays.\n- With tabs along the top, the open tab and the toolbar can take the website's color (Settings, Appearance, Light and glow). Soft is a light tint, Rich blends them into the page.\n- Websites that set up a keyboard, a mouse or USB audio gear can ask for one device. You pick which one, and you can take it back anytime.\n- The Themes shop is easier to find, from Settings and from the New Tab page.\n- Light, Dark and Auto always show their names in Settings, also in a small window.\n- A newer browser engine (Chromium 156.0.8078.109) with its security fixes.",
   "previousBlockMaps": [
+    {
+      "version": "0.1.0-beta.15",
+      "url": "https://github.com/Acira-dev/AciraBrowserUpdates/releases/download/v0.1.0-beta.15-windows-6ffa5a77/AciraBrowserSetup.exe.blockmap"
+    },
     {
       "version": "0.1.0-beta.14.8",
       "url": "https://github.com/Acira-dev/AciraBrowserUpdates/releases/download/v0.1.0-beta.14.8-windows-d11f73cc/AciraBrowserSetup.exe.blockmap"
@@ -32,10 +36,6 @@
     {
       "version": "0.1.0-beta.14.4",
       "url": "https://github.com/Acira-dev/AciraBrowserUpdates/releases/download/v0.1.0-beta.14.4-windows-f0d101e9/AciraBrowserSetup.exe.blockmap"
-    },
-    {
-      "version": "0.1.0-beta.13.11",
-      "url": "https://github.com/Acira-dev/AciraBrowserUpdates/releases/download/v0.1.0-beta.13.11-windows-5932deda/AciraBrowserSetup.exe.blockmap"
     }
   ]
 }
